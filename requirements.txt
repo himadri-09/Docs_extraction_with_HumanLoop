@@ -1,0 +1,10 @@
+docling
+paddleocr
+pymupdf
+pydantic
+python-dotenv
+google-genai
+label-studio
+fastapi
+uvicorn
+python-multipart

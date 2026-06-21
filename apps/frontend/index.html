@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinacPlus Review Console</title>
+    <link rel="stylesheet" href="/app/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <h1>FinacPlus Review Console</h1>
+        <p>Upload a PDF, run the extraction pipeline, and inspect review tasks and JSON outputs.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Upload PDF</h2>
+        <form id="upload-form">
+          <input id="pdf-file" type="file" accept="application/pdf" required />
+          <button type="submit">Upload and Process</button>
+        </form>
+        <p id="upload-status" class="status"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Document Detail</h2>
+        <div id="document-detail" class="detail empty">Select a document to view details.</div>
+      </section>
+    </main>
+
+    <script src="/app/app.js" defer></script>
+  </body>
+  </html>

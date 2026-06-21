@@ -1,0 +1,21 @@
+{
+  "file_name": "appraisal_doc.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "PROPERTY APPRAISAL SUMMARY REPORT\nToorak Bridge Lending LLC  |  File Ref: APR-2026-3381  |  Inspection Date: 02/28/2026\nSubject Property\nAddress:\n118 Maple Ridge Ct, Denver CO 80222\nAssociated Loan No:\nTBL-2026-00532  (orig. quote ref TBL-2026-00532-Q)\nBorrower:\nDELACRUZ, MIGUEL\nProperty Type:\nSingle Family Detached\nYear Built:\n1998\nGross Living Area:\n2,340 sq ft\nAppraised Value:\n$ 612,000.00   (as of inspection date)\nAppraiser:\nJ. Whitfield, Cert# CO-AG-44291\nComparable Sales (Table)\nComp 1 - 204 Birchwood Ln\n$ 598,500.00\n0.4 mi\nComp 2 - 77 Hollow Creek Dr\n$ 627,900.00\n0.6 mi\nComp 3 - 19 Aspen Grove Way\n$ 605,000.00\n0.9 mi\nNote: Appraised value subject to revision pending condition reinspection; see Addendum, Page 2.\n",
+      "source_method": "docling",
+      "metadata": {}
+    },
+    {
+      "page_number": 2,
+      "text": "ADDENDUM \u2014 REINSPECTION CONDITION ADJUSTMENT\nAssociated Loan No: TBL-2026-00532\nReinspection on 03/05/2026 found foundation settling not visible at initial inspection.\nAppraised value originally stated on Page 1 ($612,000.00) is REVISED DOWNWARD to $586,500.00.\nAdjustment basis: -$25,500.00 (deferred maintenance / structural risk reserve)\nNet effect on Loan-to-Value ratio: see Underwriting Notes below.\nUnderwriting Notes\nOriginal LTV (at $612,000.00 value, $490,000.00 loan): 80.07%\nRevised LTV (at $586,500.00 value, $490,000.00 loan): 83.5%\n[STAMP, partial] ...PPROVED W/ COND... -- Reviewer: T.R.  Date\nInsurance & Tax Escrow Reference\nHazard Insurance (Annual):  $ 2,140.00\nProperty Tax (Annual):      $ 7,360.00\nFlood Zone Surcharge:       $    (0.00)   N/A - Zone X\n",
+      "source_method": "docling",
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "primary_parser": "docling"
+  },
+  "raw_text": "## PROPERTY APPRAISAL SUMMARY REPORT\n\nToorak Bridge Lending LLC  |  File Ref: APR-2026-3381  |  Inspection Date: 02/28/2026\n\n## Subject Property\n\nAddress:\n\n118 Maple Ridge Ct, Denver CO 80222\n\nAssociated Loan No:\n\nTBL-2026-00532  (orig. quote ref TBL-2026-00532-Q)\n\nBorrower:\n\nDELACRUZ, MIGUEL\n\nProperty Type:\n\nSingle Family Detached\n\nYear Built:\n\n1998\n\nGross Living Area:\n\n2,340 sq ft\n\nAppraised Value:\n\n$ 612,000.00   (as of inspection date)\n\nAppraiser:\n\nJ. Whitfield, Cert# CO-AG-44291\n\n## Comparable Sales (Table)\n\nComp 1 - 204 Birchwood Ln\n\n$ 598,500.00\n\n0.4 mi\n\nComp 2 - 77 Hollow Creek Dr\n\n$ 627,900.00\n\n0.6 mi\n\nComp 3 - 19 Aspen Grove Way\n\n$ 605,000.00\n\n0.9 mi\n\nNote: Appraised value subject to revision pending condition reinspection; see Addendum, Page 2.\n\n## ADDENDUM - REINSPECTION CONDITION ADJUSTMENT\n\nAssociated Loan No: TBL-2026-00532\n\nReinspection on 03/05/2026 found foundation settling not visible at initial inspection.\n\nAppraised value originally stated on Page 1 ($612,000.00) is REVISED DOWNWARD to $586,500.00.\n\nAdjustment basis: -$25,500.00 (deferred maintenance / structural risk reserve)\n\nNet effect on Loan-to-Value ratio: see Underwriting Notes below.\n\n## Underwriting Notes\n\nOriginal LTV (at $612,000.00 value, $490,000.00 loan): 80.07%\n\nRevised LTV (at $586,500.00 value, $490,000.00 loan): 83.5%\n\n## Insurance &amp; Tax Escrow Reference\n\nHazard Insurance (Annual):  $ 2,140.00\n\nProperty Tax (Annual):      $ 7,360.00\n\nFlood Zone Surcharge:       $    (0.00)   N/A - Zone X\n\n<!-- image -->"
+}

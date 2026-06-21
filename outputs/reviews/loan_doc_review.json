@@ -1,0 +1,38 @@
+[
+  {
+    "data": {
+      "document": "loan_doc.pdf",
+      "task_type": "low_confidence_field",
+      "field_name": "appraised_value",
+      "value": "",
+      "text": "",
+      "source_page": "",
+      "confidence": "low",
+      "reason": "No appraised value listed in the document"
+    }
+  },
+  {
+    "data": {
+      "document": "loan_doc.pdf",
+      "task_type": "degraded_block",
+      "field_name": "",
+      "value": "",
+      "text": "Borower Signature: ___________________   Date: 03/14/2O26",
+      "source_page": 2,
+      "confidence": "medium",
+      "reason": "Contains OCR typos: 'Borower' instead of 'Borrower' and '2O26' with letter 'O' instead of '0'."
+    }
+  },
+  {
+    "data": {
+      "document": "loan_doc.pdf",
+      "task_type": "degraded_block",
+      "field_name": "",
+      "value": "",
+      "text": "Loan No: TBL-2O26-OO417-A    Property: 447I Sunset Crest Dr",
+      "source_page": 2,
+      "confidence": "medium",
+      "reason": "Contains OCR typos: 'TBL-2O26-OO417-A' with letter 'O' instead of '0' and '447I' with letter 'I' instead of '1'."
+    }
+  }
+]

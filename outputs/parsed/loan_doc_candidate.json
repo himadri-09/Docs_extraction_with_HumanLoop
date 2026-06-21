@@ -1,0 +1,21 @@
+{
+  "file_name": "loan_doc.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "LOAN ESTIMATE\nToorak Bridge Lending LLC  |  NMLS #998212  |  Date Issued: 03/14/2026\nBorrower Information\nBorrower Name:\nRAMASWAMY, ANITA K  (a/k/a Anita Rama)\nCo-Borrower:\n\u2014\nProperty Address:\n4471 Sunset Crest Dr, Unit 2B, Austin TX 78745\nLoan Amount:\n$ 1,240,000.00\nLoan Purpose:\n[X] Purchase   [ ] Refinance   [ ] Construction\nInterest Rate:\n9.875% (Initial) -- see Adjustable Rate Rider, Section 4(b)\nLoan Term:\n24 Months, IO, Balloon at Maturity\nLoan Number:\nTBL-2026-00417-A   (supersedes draft # TBL-2026-00417)\nClosing Cost Summary (Table)\nOrigination Charges\n$ 18,600.00\nServices Borrower Did Not Shop For\n$ 4,250.00\nServices Borrower Did Shop For\n$ 2,100.00\nTotal Loan Costs (A+B+C)\n$ 24,950.00\nTaxes and Other Govt Fees\n$ 9,920.00   *see note below\nPrepaids\n$ 31,000.00\nTotal Other Costs (E+F+G+H)\n$ 40,920.00\nTOTAL CLOSING COSTS (D+I)\n$ 65,870.00\n*Note: County recording fee revised post-CD; see Page 2 Addendum for corrected govt fee schedule.\n",
+      "source_method": "docling",
+      "metadata": {}
+    },
+    {
+      "page_number": 2,
+      "text": "ADDENDUM TO LOAN ESTIMATE \u2014 FEE CORRECTION\nLoan Number: TBL-2026-00417-A\nPer county recorder notice dated 03/18/2026, the recording fee originally\nquoted on Page 1 ($9,920.00) is REVISED to $11,475.00. All other figures unchanged.\nRevised TOTAL CLOSING COSTS: $67,425.00\nBORROWER ACKNOWLEDGMENT (SCANNED COPY - signature page follows)\nI/We acknowledge receipt of this Loan Estimate on the date indicated below.\nBorower Signature: ___________________   Date: 03/14/2O26\nLoan No: TBL-2O26-OO417-A    Property: 447I Sunset Crest Dr\nEscrow Account Disclosure\nInitial Escrow Deposit:  $ 6,840.00\nMonthly Escrow Payment: $    570.00\nAggregate Adjustment:   $   (140.00)\n",
+      "source_method": "docling",
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "primary_parser": "docling"
+  },
+  "raw_text": "## LOAN ESTIMATE\n\nToorak Bridge Lending LLC  |  NMLS #998212  |  Date Issued: 03/14/2026\n\n## Borrower Information\n\nBorrower Name:\n\nRAMASWAMY, ANITA K  (a/k/a Anita Rama)\n\nCo-Borrower:\n\n-\n\nProperty Address:\n\n4471 Sunset Crest Dr, Unit 2B, Austin TX 78745\n\nLoan Amount:\n\n$ 1,240,000.00\n\nLoan Purpose:\n\n- [ ] [X] Purchase   [ ] Refinance   [ ] Construction\n\nInterest Rate:\n\n9.875% (Initial) -- see Adjustable Rate Rider, Section 4(b)\n\nLoan Term:\n\n24 Months, IO, Balloon at Maturity\n\nLoan Number:\n\nTBL-2026-00417-A   (supersedes draft # TBL-2026-00417)\n\n## Closing Cost Summary (Table)\n\nOrigination Charges\n\n$ 18,600.00\n\nServices Borrower Did Not Shop For\n\n$ 4,250.00\n\nServices Borrower Did Shop For\n\n$ 2,100.00\n\nTotal Loan Costs (A+B+C)\n\n$ 24,950.00\n\nTaxes and Other Govt Fees\n\n$ 9,920.00   *see note below\n\nPrepaids\n\n$ 31,000.00\n\nTotal Other Costs (E+F+G+H)\n\n$ 40,920.00\n\nTOTAL CLOSING COSTS (D+I)\n\n$ 65,870.00\n\n*Note: County recording fee revised post-CD; see Page 2 Addendum for corrected govt fee schedule.\n\n## ADDENDUM TO LOAN ESTIMATE - FEE CORRECTION\n\nLoan Number: TBL-2026-00417-A\n\nPer county recorder notice dated 03/18/2026, the recording fee originally quoted on Page 1 ($9,920.00) is REVISED to $11,475.00. All other figures unchanged.\n\nRevised TOTAL CLOSING COSTS: $67,425.00\n\n<!-- image -->\n\n## Escrow Account Disclosure\n\nInitial Escrow Deposit:  $ 6,840.00 Monthly Escrow Payment: $    570.00\n\nAggregate Adjustment:   $   (140.00)"
+}

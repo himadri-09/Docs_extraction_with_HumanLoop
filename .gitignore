@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+**/__pycache__/
+**/__init__.py
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+.ipynb_checkpoints/
+*.db
+*.sqlite3
+*.log
+*.bak
+*.swp
+.DS_Store
+apps/backend/storage/

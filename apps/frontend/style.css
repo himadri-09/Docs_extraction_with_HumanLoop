@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: linear-gradient(180deg, #f6f0e7 0%, #fbfaf7 100%);
+  color: #1f1a17;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.hero p {
+  margin: 0;
+  max-width: 700px;
+  line-height: 1.5;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #d8cfc2;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(84, 65, 40, 0.08);
+}
+
+form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+button {
+  background: #8b5e3c;
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #734a2d;
+}
+
+.status {
+  min-height: 1.25rem;
+}
+
+.detail.empty,
+.empty {
+  color: #6d635b;
+}
+
+.detail-grid {
+  display: grid;
+  gap: 16px;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #f5efe6;
+  border-radius: 10px;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+code {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}

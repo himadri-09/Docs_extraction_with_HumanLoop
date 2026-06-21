@@ -1,0 +1,169 @@
+{
+  "document_type": {
+    "value": "PROPERTY APPRAISAL SUMMARY REPORT",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "document_identifier": {
+    "value": "APR-2026-3381",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "borrower_name": {
+    "value": "DELACRUZ, MIGUEL",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "property_address": {
+    "value": "118 Maple Ridge Ct, Denver CO 80222",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "appraised_value": {
+    "value": "$586,500.00",
+    "source_page": 2,
+    "confidence": "high",
+    "reason": "Revised downward from $612,000.00 on Page 2 due to foundation settling.",
+    "currency": "USD"
+  },
+  "loan_amount": {
+    "value": "$490,000.00",
+    "source_page": 2,
+    "confidence": "high",
+    "reason": "Extracted from Underwriting Notes on Page 2.",
+    "currency": "USD"
+  },
+  "interest_rate": {
+    "value": null,
+    "source_page": null,
+    "confidence": "low",
+    "reason": "Not present in the document."
+  },
+  "tables": [
+    {
+      "name": "Comparable Sales",
+      "source_page": 1,
+      "confidence": "high",
+      "reason": null,
+      "rows": [
+        {
+          "cells": [
+            {
+              "column_name": "Property",
+              "value": "Comp 1 - 204 Birchwood Ln"
+            },
+            {
+              "column_name": "Price",
+              "value": "$ 598,500.00"
+            },
+            {
+              "column_name": "Distance",
+              "value": "0.4 mi"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Property",
+              "value": "Comp 2 - 77 Hollow Creek Dr"
+            },
+            {
+              "column_name": "Price",
+              "value": "$ 627,900.00"
+            },
+            {
+              "column_name": "Distance",
+              "value": "0.6 mi"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Property",
+              "value": "Comp 3 - 19 Aspen Grove Way"
+            },
+            {
+              "column_name": "Price",
+              "value": "$ 605,000.00"
+            },
+            {
+              "column_name": "Distance",
+              "value": "0.9 mi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Insurance & Tax Escrow Reference",
+      "source_page": 2,
+      "confidence": "high",
+      "reason": null,
+      "rows": [
+        {
+          "cells": [
+            {
+              "column_name": "Escrow Item",
+              "value": "Hazard Insurance (Annual)"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 2,140.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Escrow Item",
+              "value": "Property Tax (Annual)"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 7,360.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Escrow Item",
+              "value": "Flood Zone Surcharge"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$    (0.00)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrected_values": [
+    {
+      "field_name": "appraised_value",
+      "value": "$586,500.00",
+      "source_page": 2,
+      "confidence": "high",
+      "reason": "Appraised value originally stated on Page 1 ($612,000.00) is REVISED DOWNWARD to $586,500.00 due to foundation settling."
+    }
+  ],
+  "degraded_blocks": [
+    {
+      "text": "[STAMP, partial] ...PPROVED W/ COND... -- Reviewer: T.R.  Date",
+      "source_page": 2,
+      "confidence": "medium",
+      "reason": "Stamp is partially legible."
+    }
+  ],
+  "validation_notes": [],
+  "pipeline_notes": [
+    "Primary parser: docling."
+  ]
+}

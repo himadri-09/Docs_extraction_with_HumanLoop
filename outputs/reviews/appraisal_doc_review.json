@@ -1,0 +1,26 @@
+[
+  {
+    "data": {
+      "document": "appraisal_doc.pdf",
+      "task_type": "low_confidence_field",
+      "field_name": "interest_rate",
+      "value": null,
+      "text": "",
+      "source_page": null,
+      "confidence": "low",
+      "reason": "Not present in the document."
+    }
+  },
+  {
+    "data": {
+      "document": "appraisal_doc.pdf",
+      "task_type": "degraded_block",
+      "field_name": "",
+      "value": null,
+      "text": "[STAMP, partial] ...PPROVED W/ COND... -- Reviewer: T.R.  Date",
+      "source_page": 2,
+      "confidence": "medium",
+      "reason": "Stamp is partially legible."
+    }
+  }
+]

@@ -1,0 +1,230 @@
+{
+  "document_type": {
+    "value": "Loan Estimate",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "document_identifier": {
+    "value": "TBL-2026-00417-A",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "borrower_name": {
+    "value": "RAMASWAMY, ANITA K  (a/k/a Anita Rama)",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "property_address": {
+    "value": "4471 Sunset Crest Dr, Unit 2B, Austin TX 78745",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "appraised_value": {
+    "value": null,
+    "source_page": null,
+    "confidence": "low",
+    "reason": "No appraised value listed in the document",
+    "currency": "USD"
+  },
+  "loan_amount": {
+    "value": "$ 1,240,000.00",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null,
+    "currency": "USD"
+  },
+  "interest_rate": {
+    "value": "9.875% (Initial) -- see Adjustable Rate Rider, Section 4(b)",
+    "source_page": 1,
+    "confidence": "high",
+    "reason": null
+  },
+  "tables": [
+    {
+      "name": "Closing Cost Summary",
+      "source_page": 1,
+      "confidence": "high",
+      "reason": null,
+      "rows": [
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Origination Charges"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 18,600.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Services Borrower Did Not Shop For"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 4,250.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Services Borrower Did Shop For"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 2,100.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Total Loan Costs (A+B+C)"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 24,950.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Taxes and Other Govt Fees"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 9,920.00   *see note below"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Prepaids"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 31,000.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "Total Other Costs (E+F+G+H)"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 40,920.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Cost Category",
+              "value": "TOTAL CLOSING COSTS (D+I)"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 65,870.00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Escrow Account Disclosure",
+      "source_page": 2,
+      "confidence": "high",
+      "reason": null,
+      "rows": [
+        {
+          "cells": [
+            {
+              "column_name": "Escrow Item",
+              "value": "Initial Escrow Deposit"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$ 6,840.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Escrow Item",
+              "value": "Monthly Escrow Payment"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$    570.00"
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "column_name": "Escrow Item",
+              "value": "Aggregate Adjustment"
+            },
+            {
+              "column_name": "Amount",
+              "value": "$   (140.00)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrected_values": [
+    {
+      "field_name": "Taxes and Other Govt Fees",
+      "value": "$11,475.00",
+      "source_page": 2,
+      "confidence": "high",
+      "reason": "Revised from $9,920.00 per county recorder notice dated 03/18/2026."
+    },
+    {
+      "field_name": "TOTAL CLOSING COSTS",
+      "value": "$67,425.00",
+      "source_page": 2,
+      "confidence": "high",
+      "reason": "Revised from $65,870.00 due to recording fee correction."
+    }
+  ],
+  "degraded_blocks": [
+    {
+      "text": "Borower Signature: ___________________   Date: 03/14/2O26",
+      "source_page": 2,
+      "confidence": "medium",
+      "reason": "Contains OCR typos: 'Borower' instead of 'Borrower' and '2O26' with letter 'O' instead of '0'."
+    },
+    {
+      "text": "Loan No: TBL-2O26-OO417-A    Property: 447I Sunset Crest Dr",
+      "source_page": 2,
+      "confidence": "medium",
+      "reason": "Contains OCR typos: 'TBL-2O26-OO417-A' with letter 'O' instead of '0' and '447I' with letter 'I' instead of '1'."
+    }
+  ],
+  "validation_notes": [],
+  "pipeline_notes": [
+    "Primary parser: docling."
+  ]
+}
